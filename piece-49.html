@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AtchaJohn — APP49</title>
+    <style>
+        body { 
+            background: black; 
+            color: white; 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 20px; 
+            text-align: center; 
+        }
+        header { 
+            padding: 20px 0; 
+            border-bottom: 1px solid #444; 
+        }
+        h1 a { 
+            color: white; 
+            text-decoration: none; 
+        }
+        figure { 
+            margin: 40px auto; 
+            max-width: 90%; 
+        }
+        img { 
+            max-width: 100%; 
+            height: auto; 
+            display: block; 
+            margin: 0 auto; 
+        }
+        figcaption { 
+            font-style: italic; 
+            color: #aaa; 
+            font-size: 1.2em; 
+            margin-top: 20px; 
+        }
+        .signature { 
+            margin-top: 60px; 
+            font-size: 1em; 
+            color: #aaa; 
+        }
+
+        /* Dropdown Menu */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #1A1A1A;
+            min-width: 220px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.8);
+            z-index: 10;
+            text-align: left;
+            margin-top: 8px;
+            border: 1px solid #444;
+        }
+        .dropdown-content a {
+            color: #F0F0F0;
+            padding: 12px 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-content a:hover {
+            background-color: #333;
+        }
+        .dropdown-content.show {
+            display: block;
+        }
+
+/* Improved Header & Menu Styling */
+header {
+    padding: 25px 0;
+    border-bottom: 1px solid #555;
+}
+
+h1 {
+    margin: 0 0 15px 0;
+    font-size: 2.8em;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #ddd;
+    margin: 0 18px;
+    text-decoration: none;
+    font-size: 1.25em;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Dropdown specific */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown > a {
+    color: #ff3333 !important;   /* Stronger red for APP Series */
+    font-weight: bold;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #111;
+    min-width: 240px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.9);
+    z-index: 10;
+    text-align: left;
+    margin-top: 10px;
+    border: 1px solid #555;
+    border-radius: 4px;
+}
+
+.dropdown-content a {
+    color: #ddd;
+    padding: 14px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 1.1em;
+}
+
+.dropdown-content a:hover {
+    background-color: #333;
+    color: white;
+}
+
+.dropdown-content.show {
+    display: block;
+}
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">AtchaJohn</a></h1>
+        
+        <nav>
+            <a href="index.html">Home</a>
+            
+            <div class="dropdown">
+                <a href="#" style="color: #B22222;" onclick="toggleDropdown()">APP Series ▼</a>
+                <div id="dropdownContent" class="dropdown-content">
+                    <a href="gallery-1.html">Gallery 1</a>
+                    <a href="gallery-2.html">Gallery 2</a>
+                    <a href="gallery-3.html">Gallery 3</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <figure>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px;">
+            <img src="Compress APP6 Onward/Compress_APP49a.png" alt="APP49a artwork" style="flex: 1 1 300px; max-width: 45%; margin: 0;">
+            <img src="Compress APP6 Onward/Compress_APP49b.png" alt="APP49b artwork" style="flex: 1 1 300px; max-width: 45%; margin: 0;">
+        </div>
+        <figcaption>
+            APP49 -- IPR4
+            <br><br><br>
+            Title: Words In This New Miasma
+        </figcaption>
+    </figure>
+
+    <div class="signature">
+        AtchaJohn — 30 Nov 2026
+    </div>
+
+    <p class="back-to-gallery" style="margin-top: 50px; font-size: 1.1em;">
+        <a href="gallery-3.html" style="color: #aaa; text-decoration: none;">← Back to Gallery 3</a>
+    </p>
+
+ <script>
+    function toggleDropdown() {
+        document.getElementById("dropdownContent").classList.toggle("show");
+    }
+    </script>
+</body>
+</html>
